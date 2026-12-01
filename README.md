@@ -273,6 +273,6 @@ The sandbox values file (`helm_values/values-sandbox.yaml`) is always updated wi
 
 ### Releasing a new version
 
-1. Bump `appVersion` in `helm/Chart.yaml` in your PR (e.g. `"1.2.0"`)
+1. Set `version` and `appVersion` in `helm/Chart.yaml` to the new version in your PR (e.g. `1.2.0`; the two are always equal)
 2. Merge to `main`
-3. CI automatically creates git tag `v1.2.0` and its GitHub Release, and pushes the image tagged `1.2.0`: the git tag keeps the `v`, the image tag does not, as in dkim-milter and arc-milter
+3. CI automatically creates git tag `v1.2.0` and its GitHub Release, and pushes the image tagged `1.2.0`: the git tag keeps the `v`, the image tag does not, as in dkim-milter and arc-milter. The chart goes to `oci://ghcr.io/yarilomail/charts/mailfrom-milter`, signed with cosign

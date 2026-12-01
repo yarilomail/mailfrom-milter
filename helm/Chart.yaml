@@ -2,5 +2,29 @@ apiVersion: v2
 name: mailfrom-milter
 description: Postfix milter that checks From-header and envelope-from domain alignment
 type: application
-version: 1.1.17
-appVersion: "1.3.19"
+# The chart's version is the program's, as in dkim-milter and arc-milter.
+version: 1.3.20
+appVersion: "1.3.20"
+
+# Shown on the Artifact Hub package page.
+annotations:
+  artifacthub.io/license: AGPL-3.0
+  artifacthub.io/links: |
+    - name: Website
+      url: https://yarilomail.org
+    - name: Documentation
+      url: https://github.com/yarilomail/mailfrom-milter#readme
+    - name: Source
+      url: https://github.com/yarilomail/mailfrom-milter
+
+keywords:
+  - dmarc
+  - spoofing
+  - milter
+  - mail
+  - email
+  - kubernetes
+icon: https://raw.githubusercontent.com/yarilomail/yarilo/main/docs/icon.svg
+home: https://yarilomail.org
+sources:
+  - https://github.com/yarilomail/mailfrom-milter
