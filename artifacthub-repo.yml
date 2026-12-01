@@ -1,5 +1,5 @@
 # Artifact Hub repository metadata, pushed to
 # ghcr.io/yarilomail/charts/mailfrom-milter:artifacthub.io by
 # .github/workflows/artifacthub.yaml; it proves control of the chart
-# repository (Verified Publisher). The repositoryID is added once the
-# repository is registered on Artifact Hub, after the first chart release.
+# repository (Verified Publisher).
+repositoryID: 1ed50298-da78-431e-84ae-08401893eb4a
