@@ -3,8 +3,8 @@ name: mailfrom-milter
 description: Postfix milter that checks From-header and envelope-from domain alignment
 type: application
 # The chart's version is the program's, as in dkim-milter and arc-milter.
-version: 1.3.20
-appVersion: "1.3.20"
+version: 1.3.21
+appVersion: "1.3.21"
 
 # Shown on the Artifact Hub package page.
 annotations:
